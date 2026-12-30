@@ -1,0 +1,6 @@
+{
+  "name": "AVI GUILD GLORY V1",
+  "description": "Recovered Android application for AVI GUILD GLORY V1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
